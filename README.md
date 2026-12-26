@@ -13,4 +13,3 @@ SAS Viya, SAS, cluster analysis, data visualization, Microsoft Excel
 
 ## Files
 - `Clustering_Analysis.pdf` - SAS Viya clustering output and charts
-- `thumbnail.png` - project thumbnail
